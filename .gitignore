@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Node/React
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.eslintcache
+.cache/
+
+# Build artifacts
+build/
+dist/
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Frontend build
+frontend/build/
+
+# Backend
+backend/build/
+backend/dist/
+
+# Auth service
+auth-service/node_modules/
+auth-service/build/
+auth-service/dist/
+
+# Payment service
+payment-service/node_modules/
+payment-service/build/
+payment-service/dist/
+
+# Docker
+*.pid
+*.seed
+.docker/
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
